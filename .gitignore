@@ -1,0 +1,16 @@
+.venv/
+data/
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.geojson
+*.shp
+*.dbf
+*.prj
+*.cpg
+*.shx
+.quarto/
+.ipynb_checkpoints/
+*_files/
+*.html
